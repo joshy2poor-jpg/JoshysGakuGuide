@@ -1,25 +1,23 @@
 {
-  "checked_at_utc": "2026-12-22T05:54:58+00:00",
+  "checked_at_utc": "2026-12-22T13:20:39+00:00",
   "codes": [
     {
       "code": "1212",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "1MOREWEEK",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "9999rerolls",
@@ -27,7 +25,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -36,7 +34,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -45,7 +43,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -54,7 +52,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -63,7 +61,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -72,7 +70,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -81,7 +79,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -90,18 +88,17 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "GAKURAN",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "GAKURANCOMEBACK",
@@ -109,18 +106,17 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "GAKURANOG",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "GARDENFIX",
@@ -128,7 +124,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -137,7 +133,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -146,7 +142,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -155,18 +151,17 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "HOMECOMING",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "idk",
@@ -174,7 +169,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -183,7 +178,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -192,7 +187,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -201,45 +196,39 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "limitedhalloweenitemsgogetthemtoflex",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "MANGA",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "MERRYCHRISTMASFROMSHEM",
       "status": "unverified",
-      "sources": [
-        "ClaimCodes"
-      ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "sources": [],
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "MERRYCHRISTMASFROMYUUKI",
       "status": "unverified",
-      "sources": [
-        "ClaimCodes"
-      ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "sources": [],
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -248,7 +237,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -257,7 +246,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -266,7 +255,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -275,7 +264,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -284,7 +273,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -293,7 +282,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -302,7 +291,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -311,7 +300,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -320,28 +309,26 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "random",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "riptaiman",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "RuningCharacters",
@@ -349,7 +336,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -358,7 +345,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -367,7 +354,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -376,7 +363,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -385,7 +372,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -394,28 +381,26 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "SSJGOKU",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "strays",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "SUBZERO",
@@ -423,18 +408,17 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "THANKSGIVING",
-      "status": "reported_active",
+      "status": "unverified",
       "sources": [
-        "RoCodes",
-        "ClaimCodes"
+        "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
-      "note": "Listed by at least two monitored sources; still not tested in-game."
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
+      "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "UMA",
@@ -442,7 +426,7 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -451,16 +435,14 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
       "code": "VET",
       "status": "unverified",
-      "sources": [
-        "ClaimCodes"
-      ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "sources": [],
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     },
     {
@@ -469,14 +451,14 @@
       "sources": [
         "RoCodes"
       ],
-      "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+      "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
       "note": "Only one monitored source currently lists this code; verify manually."
     }
   ],
   "awakening_source": {
     "url": "https://gakuran.cc/fighting-styles",
     "status": "checked_no_change",
-    "last_checked_at_utc": "2026-12-22T05:54:58+00:00",
+    "last_checked_at_utc": "2026-12-22T13:20:39+00:00",
     "last_changed_at_utc": "2026-12-21T13:59:27+00:00",
     "sha256": "f01a5899fd0d0a044fbe8cfa97f21eb85604fb7628aa3007eff4f3d86cb40792",
     "note": "A source change was detected. Review the current guide before publishing changed awakening requirements."
@@ -540,24 +522,9 @@
     {
       "name": "ClaimCodes",
       "url": "https://claimcodes.gg/roblox/gakuran/",
-      "codes": [
-        "1212",
-        "1MOREWEEK",
-        "GAKURAN",
-        "GAKURANOG",
-        "HOMECOMING",
-        "MANGA",
-        "MERRYCHRISTMASFROMSHEM",
-        "MERRYCHRISTMASFROMYUUKI",
-        "SSJGOKU",
-        "THANKSGIVING",
-        "VET",
-        "limitedhalloweenitemsgogetthemtoflex",
-        "random",
-        "riptaiman",
-        "strays"
-      ],
-      "ok": true
+      "codes": [],
+      "ok": false,
+      "error": "No code candidates found in active section; page format may have changed."
     },
     {
       "name": "Game.Guide",
@@ -568,6 +535,7 @@
     }
   ],
   "warnings": [
+    "ClaimCodes: ValueError: No code candidates found in active section; page format may have changed.",
     "Game.Guide: ValueError: No code candidates found in active section; page format may have changed."
   ],
   "important": "Reported status is based on third-party source agreement, not live redemption in Roblox. New or changed awakening details require human review."
